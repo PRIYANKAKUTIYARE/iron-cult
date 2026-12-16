@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Services from "./components/Services";
 import Trainers from "./components/Trainers";
 import Facilities from "./components/Facilities";
+import VideoTour from "./components/VideoTour";
 import Testimonials from "./components/Testimonials";
 import Blog from "./components/Blog";
 import Contact from "./components/Contact";
@@ -17,6 +18,7 @@ export default function App() {
         <Services />
         <Trainers />
         <Facilities />
+        <VideoTour />
         <Testimonials />
         <Blog />
         <Contact />
